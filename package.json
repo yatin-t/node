@@ -1,0 +1,13 @@
+{
+  "name": "dynamic-ascii-server",
+  "version": "1.0.0",
+  "description": "A unique Node.js web server with ASCII art, real-time stats, and interactive features",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["node", "server", "ascii", "creative"],
+  "author": "",
+  "license": "ISC"
+}
