@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "A unique Node.js web server with ASCII art, real-time stats, and interactive features",
   "main": "server.js",
+  "engines": {
+    "node": ">=18.x"
+  },
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js"
